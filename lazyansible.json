@@ -1,0 +1,22 @@
+{
+    "version": "1.0.2",
+    "architecture": {
+        "32bit": {
+            "url": "https://github.com/kocierik/lazyansible/releases/download/v1.0.2/lazyansible_1.0.2_windows_i386.zip",
+            "bin": [
+                "lazyansible.exe"
+            ],
+            "hash": "f6eca65aa8f2c79ea09d32bdef5ee7386086c9735d63308b9dea3c6e422e774f"
+        },
+        "64bit": {
+            "url": "https://github.com/kocierik/lazyansible/releases/download/v1.0.2/lazyansible_1.0.2_windows_x86_64.zip",
+            "bin": [
+                "lazyansible.exe"
+            ],
+            "hash": "e919126798e7993def226fb07866acf0c9b38c3f99e99813cf4a12f033910cc8"
+        }
+    },
+    "homepage": "https://github.com/kocierik/lazyansible",
+    "license": "MIT",
+    "description": "A lazy TUI for Ansible — browse inventory, run playbooks, stream logs"
+}
