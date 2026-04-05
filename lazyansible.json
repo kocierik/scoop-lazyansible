@@ -1,19 +1,19 @@
 {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/kocierik/lazyansible/releases/download/v1.0.2/lazyansible_1.0.2_windows_i386.zip",
+            "url": "https://github.com/kocierik/lazyansible/releases/download/v1.0.3/lazyansible_1.0.3_windows_i386.zip",
             "bin": [
                 "lazyansible.exe"
             ],
-            "hash": "f6eca65aa8f2c79ea09d32bdef5ee7386086c9735d63308b9dea3c6e422e774f"
+            "hash": "2516e35a189589efae18580adf3c12e98b03249f16b15abd640ec3702fcfa9a3"
         },
         "64bit": {
-            "url": "https://github.com/kocierik/lazyansible/releases/download/v1.0.2/lazyansible_1.0.2_windows_x86_64.zip",
+            "url": "https://github.com/kocierik/lazyansible/releases/download/v1.0.3/lazyansible_1.0.3_windows_x86_64.zip",
             "bin": [
                 "lazyansible.exe"
             ],
-            "hash": "e919126798e7993def226fb07866acf0c9b38c3f99e99813cf4a12f033910cc8"
+            "hash": "ea8d9042e183c2483248a85f1ebbac0307dace5a01ab9a501403828fc8167055"
         }
     },
     "homepage": "https://github.com/kocierik/lazyansible",
